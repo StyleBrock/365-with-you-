@@ -7,7 +7,7 @@ const DIAS_CONTENIDO = [
     titulo: "Con la que cerró todo",
     tipoMedia: "spotify",
     mediaUrl: "https://open.spotify.com/track/6cOPYKhGLZBn6KoQGfR1V9",
-    texto: `No se me ocurría mejor forma de arrancar estos 365 días que con esta.\n\nLa primera vez que fui a ver a Álvaro Díaz fue en el Megaland. Aguanté todo el toque sin soltar una sola lágrima... hasta que cerró su presentación con Yoko. Ahí sí me ganó. Y luego, cuando volvió acá con la gira de Omakase, me sucedio lo mismo con Inarow62, aunque ya hablare de esa cancion mas a fondo en su dia, jeje.\n\nPara mí esta canción es eso: la esperanza terca de que llegue el día en que por fin te tenga enfrente, sin pantallas de por medio. Ojalá este segundo año nos acerque un poquito más a ese momento.`
+    texto: `No se me ocurría mejor forma de arrancar estos 365 días que con esta.\n\nLa primera vez que fui a ver a Álvaro Díaz fue en el Megaland. Aguanté todo el toque sin soltar una sola lágrima... hasta que cerró su presentación con Yoko. Ahí sí me ganó. Y luego, cuando volvió acá con la gira de Omakase, me sucedió lo mismo con Inarow62, aunque ya hablaré de esa canción más a fondo en su día, jeje.\n\nPara mí esta canción es eso: la esperanza terca de que llegue el día en que por fin te tenga enfrente, sin pantallas de por medio. Ojalá este segundo año nos acerque un poquito más a ese momento.`
   },
   {
     dia: 2,
