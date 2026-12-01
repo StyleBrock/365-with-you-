@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>365 Días Contigo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;1,400&family=Playfair+Display:ital,wght@0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="theme-default">
+  <div class="stars-bg" aria-hidden="true"></div>
+  <div class="stars-bg stars-layer-2" aria-hidden="true"></div>
+  <div class="shooting-stars" aria-hidden="true">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+  <div class="nebula-glow" aria-hidden="true"></div>
+
+  <main class="app-container">
+    <header class="top-header">
+      <div class="badge-pill" id="secretTrigger" title="Toca 5 veces para modo prueba">
+        ✦ Universo Compartido ✦
+      </div>
+      <h1 class="main-title">365 Días Contigo</h1>
+      <p class="subtitle" id="headerSubtitle">Cargando constelación...</p>
+
+      <div class="progress-wrapper">
+        <div class="progress-info">
+          <span id="progressLabel">Día 1 de 365</span>
+          <span id="progressPercent">0%</span>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill" id="progressFill"></div>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <button class="btn-ghost" id="btnToday">Ir a Hoy</button>
+        <button class="btn-ghost" id="btnOpenMap">Ver Calendario (365)</button>
+      </div>
+    </header>
+
+    <section class="day-card glass-panel" id="dayCard">
+      <div class="card-corner tl" aria-hidden="true"></div>
+      <div class="card-corner tr" aria-hidden="true"></div>
+      <div class="card-corner bl" aria-hidden="true"></div>
+      <div class="card-corner br" aria-hidden="true"></div>
+
+      <div class="card-top-meta">
+        <span class="day-number" id="cardDayNumber">DÍA 1</span>
+        <span class="theme-tag" id="cardTheme">Nuestro OST de fondo</span>
+      </div>
+
+      <p class="card-date" id="cardDate">1 de diciembre de 2026</p>
+      <h2 class="card-title" id="cardTitle">Título del día</h2>
+      <div class="card-divider" aria-hidden="true"><span>✦</span></div>
+
+      <div class="media-container" id="mediaContainer" hidden></div>
+
+      <div class="card-body" id="cardBody"></div>
+
+      <div class="card-signature" id="cardSignature">— Style</div>
+
+      <div class="prompt-box" id="promptBox" hidden>
+        <p class="prompt-label">✦ Misión de hoy para mi Tinta:</p>
+        <p class="prompt-text" id="promptText"></p>
+        <button class="btn-primary" id="btnCopyReply">
+          Copiar pregunta para responder por chat
+        </button>
+      </div>
+
+      <footer class="card-nav">
+        <button class="nav-btn" id="btnPrev" aria-label="Día anterior">&larr; Anterior</button>
+        <span class="nav-indicator" id="navIndicator">1 / 365</span>
+        <button class="nav-btn" id="btnNext" aria-label="Día siguiente">Siguiente &rarr;</button>
+      </footer>
+    </section>
+
+    <section class="calendar-section glass-panel" id="calendarSection" hidden>
+      <div class="calendar-header">
+        <div>
+          <h3>Constelación de Recuerdos</h3>
+          <p class="calendar-sub">Toca cualquier punto desbloqueado para volver a leer ese día.</p>
+        </div>
+        <button class="btn-ghost" id="btnCloseMap">Cerrar</button>
+      </div>
+      <div class="days-grid" id="daysGrid"></div>
+    </section>
+  </main>
+
+  <div class="toast" id="toast">Copiado. Pégalo en nuestro chat</div>
+
+  <script src="dias.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
