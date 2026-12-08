@@ -46,11 +46,18 @@ const DIAS_CONTENIDO = [
     tipoMedia: "ninguno",
     texto: `Como este espacio es para atarme a escribir y que usted me juzgue sin piedad, hoy inauguro los domingos con esto. Es un borrador que tuve que armar para un proyecto de la U y, aunque el profe me haya puesto la nota perfecta con él, la verdad es que ninguna calificación se compara con lo que opine usted.\n\n---\n\nAl guardar los documentos, encontré el llavero.\n\nEstaba en el fondo del cajón, junto a unas monedas, recibos viejos y un encendedor que ya no funcionaba. Era pequeño, de metal, con dos iniciales grabadas en la superficie. Los bordes estaban desgastados y la inscripción había perdido parte de su brillo, pero todavía podía leerse.\n\nLo sostuve entre los dedos durante unos segundos. No recuerdo cuándo fue la última vez que lo había sacado del cajón. Le di vueltas entre los dedos, procurando no detenerme demasiado en las iniciales.\n\n—Hoy no... —volví a guardarlo.\n\nMás tarde, ya en Manhattan, los colosos se alzaban sobre las calles y permanecían quietos. Desde abajo resultaba difícil imaginar cuántas vidas transcurrían detrás de aquellas ventanas, cuántas personas compartían el mismo cielo sin llegar a conocerse jamás.\n\nY entonces la vi salir de la sala de reuniones. Habían pasado años, pero había algo en su rostro que seguía siendo el mismo. Hazel.\n\n—¿Anthony? —preguntó.\n\nTragué saliva.\n\n—Hola, Hazel.\n\nY entonces me di cuenta de que no tenía ni la menor idea de qué se suponía que debía hacer después.\n\n---\n\nAhí se lo dejo, editora. ¿Qué tal se siente ese arranque?`
   },
-  {
+ {
     dia: 7,
     tema: "Algo del estilo para mi",
-    titulo: "De poco a poco hacia usted",
+    titulo: "Velitas, ahorro y el pasaporte en marcha",
     tipoMedia: "ninguno",
-    texto: `Para cerrar esta primera semana quería contarte en qué anda mi cabeza estos días.\n\nYa llevo ahorrados unos $81.000 pesos colombianos (que allá vienen siendo como unos $455 pesos mexicanos) y además logré que mi papá me vaya dando $10.000 diarios de lunes a viernes (unos $56 mexicanos al día). Sé que todavía falta camino, pero entre eso, la espera de la beca y que ando buscando camello —así sea de mesero mientras cuadran las prácticas de la U—, todo tiene un solo norte: ir construyendo nuestro futuro juntos más rápido y más sólido.\n\nDe poco a poco, como siempre te digo, pero sin quitarle los ojos de encima a la meta de tenerte enfrente.`
+    texto: `Hoy en Colombia celebramos la noche de las Velitas, y aunque todavía no estemos prendiendo velas juntos en el mismo andén, quería cerrar esta primera semana contándote cómo va el plan desde acá.\n\nYa subí lo que tengo a la mano a $95.000 pesos colombianos (unos $530 mexicanos), y sumado a $400.000 que me tiene guardados mi papá (cerca de $2.240 mexicanos), la cuenta ya empieza a tomar forma. La jugada es cubrir de ahí los $200.000 que cuesta el pasaporte y disimular con mi ahorro para que no sospechen nada en la casa y no me maten antes de tiempo, mientras sale lo de la beca y sigo buscando camello —así sea de mesero mientras cuadran las prácticas de la U—.\n\nDe poco a poco, como siempre te digo, pero cada día con los pies más puestos en la meta de tenerte enfrente.`
+  },
+{
+    dia: 8,
+    tema: "Nuestro OST de fondo",
+    titulo: "Lo prometido en Omakase: Inarow62",
+    tipoMedia: "youtube",
+    mediaUrl: "https://www.youtube.com/watch?v=21jwyjlTMVQ",
+    texto: `En el Día 1 te dejé pendiente esta deuda, así que hoy martes toca cumplirla.\n\nCuando Álvaro Díaz volvió acá con la gira de Omakase y sonó Inarow62, me pegó igual de fuerte que Yoko en su momento. Hay una parte que dice: "En los días oscuros, tu lunita estuvo, a tu lado seguro me sentía yo... y cuando todo el mundo se viró, tú dijiste no, yo me quedo aquí".\n\nCada vez que la escucho pienso en ti, porque literalmente has sido esa luz en mis días más pesados y la única que se quedó firme sin importar la distancia ni el ruido alrededor. Y sí, el día que por fin te tenga enfrente, solo voy a querer pedirte lo mismo que el coro: que te quedes un ratito más mientras te cuido como tu bodyguard.`
   }
-];
