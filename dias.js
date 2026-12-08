@@ -56,8 +56,10 @@ const DIAS_CONTENIDO = [
 {
     dia: 8,
     tema: "Nuestro OST de fondo",
-    titulo: "Lo prometido en Omakase: Inarow62",
-    tipoMedia: "youtube",
-    mediaUrl: "https://www.youtube.com/watch?v=21jwyjlTMVQ",
-    texto: `En el Día 1 te dejé pendiente esta deuda, así que hoy martes toca cumplirla.\n\nCuando Álvaro Díaz volvió acá con la gira de Omakase y sonó Inarow62, me pegó igual de fuerte que Yoko en su momento. Hay una parte que dice: "En los días oscuros, tu lunita estuvo, a tu lado seguro me sentía yo... y cuando todo el mundo se viró, tú dijiste no, yo me quedo aquí".\n\nCada vez que la escucho pienso en ti, porque literalmente has sido esa luz en mis días más pesados y la única que se quedó firme sin importar la distancia ni el ruido alrededor. Y sí, el día que por fin te tenga enfrente, solo voy a querer pedirte lo mismo que el coro: que te quedes un ratito más mientras te cuido como tu bodyguard.`
-  }
+    titulo: "Fila 62: Inarow62",
+    tipoMedia: "spotify",
+    mediaUrl: "https://open.spotify.com/track/5Yhti6baaZnDyzehjTuAwZ",
+    texto: `En el Día 1 te dejé pendiente esta deuda, así que hoy martes toca cumplirla.\n\nCuando Álvaro Díaz volvió acá con la gira de Omakase y sonó Inarow62, me pegó igual de fuerte que Yoko en su momento. Hay un dato curioso detrás del nombre: en varios aviones de vuelos largos, justo al fondo donde se cierra la cabina, la fila 62 tiene solo dos asientos juntos, como un rincón privado para dos personas viajando hacia el mismo destino.\n\nY la letra lo remata: "En los días oscuros, tu risita estuvo, a tu lado seguro me sentía yo... y cuando todo el mundo se viró, tú dijiste no, yo me quedo aquí". Ojalá no falte tanto para vernos sentados así, lado a lado, sin pantallas de por medio y pidiéndote que te quedes un ratito más mientras te cuido como tu bodyguard.`
+  },
+  ]
+  
