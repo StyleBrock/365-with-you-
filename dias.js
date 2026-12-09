@@ -61,5 +61,36 @@ const DIAS_CONTENIDO = [
     mediaUrl: "https://open.spotify.com/track/5Yhti6baaZnDyzehjTuAwZ",
     texto: `En el Día 1 te dejé pendiente esta deuda, así que hoy martes toca cumplirla.\n\nCuando Álvaro Díaz volvió acá con la gira de Omakase y sonó Inarow62, me pegó igual de fuerte que Yoko en su momento. Hay un dato curioso detrás del nombre: en varios aviones de vuelos largos, justo al fondo donde se cierra la cabina, la fila 62 tiene solo dos asientos juntos, como un rincón privado para dos personas viajando hacia el mismo destino.\n\nY la letra lo remata: "En los días oscuros, tu risita estuvo, a tu lado seguro me sentía yo... y cuando todo el mundo se viró, tú dijiste no, yo me quedo aquí". Ojalá no falte tanto para vernos sentados así, lado a lado, sin pantallas de por medio y pidiéndote que te quedes un ratito más mientras te cuido como tu bodyguard.`
   },
-  ]
+{
+    dia: 9,
+    tema: "En tu otra pantalla",
+    titulo: "Un trato justo y Navidad adelantada",
+    tipoMedia: "ninguno",
+    texto: `Hoy miércoles le toca al mundo de historias y pantallas que compartimos, y vengo a cobrar una deuda con pruebas en mano.\n\nSé perfectamente que usted pensaba que me iba a rendir o que lo iba a dejar botado a la mitad, pero sorpresa: ya me leí completo El experimento de los 21 gramos. Sí, los 48 capítulos de Gabriel y V1; desde la apuesta de las veinticuatro horas y el desastre del Proyecto Venus, hasta cuando por fin arrancan el viaje por carretera alimentando el carro con el cañón de riel y terminan bañándose en un autolavado abandonado en mitad de la nada con Venus-1 siguiéndolos como patito mecánico.\n\nAsí que, estimada Tinta, ya cumplí con mi parte y sobreviví a las setecientas y pico de páginas. Ahora le toca a usted cumplir con su palabra y empezar a verse Re:Zero conmigo. Y para que no tenga ni una sola excusa de dónde verlo, aprovecho de una vez para darle un regalo de Navidad adelantada: le voy a prestar mi cuenta de Crunchyroll que agarré con la promo de seis meses.\n\n¿Tenemos trato o va a intentar regatearme los capítulos?`
+  },
+ {
+    dia: 10,
+    tema: "Tacos y arepas",
+    titulo: "Facto culinario",
+    tipoMedia: "ninguno",
+    texto: `Chocolate con queso > nieve de limón con chilezzzzzzz.`
+  },
+  {
+    dia: 11,
+    tema: "Una pregunta para mi tinta",
+    titulo: "Guías turísticos por un día",
+    tipoMedia: "ninguno",
+    texto: `Hoy es viernes de ponerla a planear, aprovechando que cada vez falta menos para que se nos cumpla vernos.`,
+    pregunta: "Si tuviéramos un día entero libre en cada ciudad, ¿a dónde me llevarías primero en Xalapa (o en el puerto) y qué es lo primero que me pedirías conocer acá en Bogotá?"
+  },
+  {
+    dia: 12,
+    tema: "Lo que la trae a mi mente",
+    titulo: "Prometo que tiene su lado romántico",
+    tipoMedia: "spotify",
+    mediaUrl: "https://open.spotify.com/intl-es/track/0Sr7ssScx54yxdM2ols7nW?si=581dbe679d054fb5",
+    texto: `Hoy sábado toca confesar una canción que no me he podido sacar de la cabeza últimamente: "QUÉ VAS A HACER HOY?" de Omar Courtz y De La Rose.\n\nAntes de que me regañe o me mire con cara de "no tiene remedio", ya sé que usted mantiene su porte elegante y que la letra está bastante... pesada. Pero como usted ya admitió que por mi culpa le está agarrando el gusto al reguetón y que tampoco es una santa, me arriesgo.\n\nMás allá de todo lo explícito, hay partes que inevitablemente me hacen pensar en usted: eso de estar "contando las horas pa' vernos", de perderme en sus ojos y, sobre todo, esa línea de "tú me enamoraste, yo no quería enamorarme así". Al final, entre tanto ritmo, la idea sigue siendo la misma: las ganas enormes de que llegue el día en que por fin podamos vernos frente a frente.`
+  },
+];
+
   
