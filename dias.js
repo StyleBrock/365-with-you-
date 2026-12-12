@@ -86,10 +86,10 @@ const DIAS_CONTENIDO = [
   {
     dia: 12,
     tema: "Lo que la trae a mi mente",
-    titulo: "Prometo que tiene su lado romántico",
+    titulo: "Prometo que tiene su encanto",
     tipoMedia: "spotify",
-    mediaUrl: "https://open.spotify.com/intl-es/track/0Sr7ssScx54yxdM2ols7nW?si=581dbe679d054fb5",
-    texto: `Hoy sábado toca confesar una canción que no me he podido sacar de la cabeza últimamente: "QUÉ VAS A HACER HOY?" de Omar Courtz y De La Rose.\n\nAntes de que me regañe o me mire con cara de "no tiene remedio", ya sé que usted mantiene su porte elegante y que la letra está bastante... pesada. Pero como usted ya admitió que por mi culpa le está agarrando el gusto al reguetón y que tampoco es una santa, me arriesgo.\n\nMás allá de todo lo explícito, hay partes que inevitablemente me hacen pensar en usted: eso de estar "contando las horas pa' vernos", de perderme en sus ojos y, sobre todo, esa línea de "tú me enamoraste, yo no quería enamorarme así". Al final, entre tanto ritmo, la idea sigue siendo la misma: las ganas enormes de que llegue el día en que por fin podamos vernos frente a frente.`
+    mediaUrl: "https://open.spotify.com/intl-es/track/0Sr7ssScx54yxdM2ols7nW?si=9aebac726a544e6b",
+    texto: `Si usted escucha esta canción sin contexto, probablemente me va a decir que estoy perdido. Se llama "QUÉ VAS A HACER HOY?" de Omar Courtz, y sí, reconozco que la letra no es precisamente poesía del Renacimiento.\n\nPero entre usted y yo, ya sabemos que detrás de todo ese porte tan serio usted tampoco es una santa. Y la verdad es que, quitando lo explícito, la canción tiene frases que me pegan directo: perderme en sus ojos, contar las horas para vernos y admitir que me enamoré cuando ni siquiera lo estaba buscando.\n\nEscúchela sin regañarme mucho, que en el fondo va dedicada con todo el cariño. Y con audifonos puestos, por favor, que no quiero que nadie más se entere de lo que le estoy diciendo.`
   },
 ];
 
