@@ -88,7 +88,7 @@ const DIAS_CONTENIDO = [
     tema: "Lo que la trae a mi mente",
     titulo: "Prometo que tiene su encanto",
     tipoMedia: "spotify",
-    mediaUrl: "https://open.spotify.com/intl-es/track/0Sr7ssScx54yxdM2ols7nW?si=9aebac726a544e6b",
+    mediaUrl: "https://open.spotify.com/track/0Sr7ssScx54yxdM2ols7nW?si=7dbf50b73a0e4d88",
     texto: `Si usted escucha esta canción sin contexto, probablemente me va a decir que estoy perdido. Se llama "QUÉ VAS A HACER HOY?" de Omar Courtz, y sí, reconozco que la letra no es precisamente poesía del Renacimiento.\n\nPero entre usted y yo, ya sabemos que detrás de todo ese porte tan serio usted tampoco es una santa. Y la verdad es que, quitando lo explícito, la canción tiene frases que me pegan directo: perderme en sus ojos, contar las horas para vernos y admitir que me enamoré cuando ni siquiera lo estaba buscando.\n\nEscúchela sin regañarme mucho, que en el fondo va dedicada con todo el cariño. Y con audifonos puestos, por favor, que no quiero que nadie más se entere de lo que le estoy diciendo.`
   },
 ];
