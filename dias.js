@@ -91,6 +91,13 @@ const DIAS_CONTENIDO = [
     mediaUrl: "https://open.spotify.com/track/0Sr7ssScx54yxdM2ols7nW?si=7dbf50b73a0e4d88",
     texto: `Si usted escucha esta canción sin contexto, probablemente me va a decir que estoy perdido. Se llama "QUÉ VAS A HACER HOY?" de Omar Courtz, y sí, reconozco que la letra no es precisamente poesía del Renacimiento.\n\nPero entre usted y yo, ya sabemos que detrás de todo ese porte tan serio usted tampoco es una santa. Y la verdad es que, quitando lo explícito, la canción tiene frases que me pegan directo: perderme en sus ojos, contar las horas para vernos y admitir que me enamoré cuando ni siquiera lo estaba buscando.\n\nEscúchela sin regañarme mucho, que en el fondo va dedicada con todo el cariño. Y con audifonos puestos, por favor, que no quiero que nadie más se entere de lo que le estoy diciendo.`
   },
-];
+{
+    dia: 13,
+    tema: "Un borrador",
+    titulo: "Nota a la 1:00 a.m.",
+    tipoMedia: "texto",
+    mediaUrl: "",
+    texto: `A veces empiezo a escribir algo pensando que va a salir una historia cualquiera y a la mitad me doy cuenta de que otra vez estoy hablando de usted.\n\nNo me sale escribir cosas perfectas ni discursos bonitos de película; me sale esto: admitir que me cuesta soltar la cabeza, que a veces me pierdo en mis propias vueltas, pero que usted sigue siendo lo único que tiene sentido cuando todo lo demás hace demasiado ruido.`
+  },
 
   
