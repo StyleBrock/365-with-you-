@@ -99,5 +99,4 @@ const DIAS_CONTENIDO = [
     mediaUrl: "",
     texto: `A veces empiezo a escribir algo pensando que va a salir una historia cualquiera y a la mitad me doy cuenta de que otra vez estoy hablando de usted.\n\nNo me sale escribir cosas perfectas ni discursos bonitos de película; me sale esto: admitir que me cuesta soltar la cabeza, que a veces me pierdo en mis propias vueltas, pero que usted sigue siendo lo único que tiene sentido cuando todo lo demás hace demasiado ruido.`
   },
-
-  
+];
