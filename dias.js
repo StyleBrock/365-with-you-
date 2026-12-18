@@ -93,10 +93,83 @@ const DIAS_CONTENIDO = [
   },
 {
     dia: 13,
-    tema: "Un borrador",
-    titulo: "Nota a la 1:00 a.m.",
+    tema: "Continuación (21 gramos)",
+    titulo: "Quedarse en el silencio",
     tipoMedia: "texto",
     mediaUrl: "",
-    texto: `A veces empiezo a escribir algo pensando que va a salir una historia cualquiera y a la mitad me doy cuenta de que otra vez estoy hablando de usted.\n\nNo me sale escribir cosas perfectas ni discursos bonitos de película; me sale esto: admitir que me cuesta soltar la cabeza, que a veces me pierdo en mis propias vueltas, pero que usted sigue siendo lo único que tiene sentido cuando todo lo demás hace demasiado ruido.`
+    texto: `—No te burles de mí, máquina —escupió Gabriel al fin, con la voz tensa, intentando recuperar ese tono de autoridad que ya no le quedaba igual—. ¿Desde cuándo un pedazo de chatarra decide qué palabras merezco leer?
+
+V1 no retrocedió. Inclinó un poco la cabeza, como si estuviera procesando una pregunta mal formulada, y borró el mensaje anterior de un solo barrido con la palma metálica. No por obediencia, sino para hacer espacio.
+
+Con el mismo dedo manchado de ceniza, trazó una segunda línea más corta:
+
+[NO ES BURLA. LA CULPA NO SIRVE DE NADA. SOLO SIGUE VIVO.]
+
+Gabriel soltó una risa seca, amarga, y dejó caer la cabeza contra la pared. La máquina tenía una forma insoportablemente fría de desarmarle todos los argumentos.
+
+—No es tan simple —susurró, más para sí mismo que para ella—. Cuando solo sabes obedecer, quedarte sin propósito se siente igual que desaparecer.
+
+V1 observó un segundo sus alas de cristal agrietadas y luego, en lugar de irse o volver a apuntarle, simplemente se sentó en el suelo a un metro de distancia. No había palabras para arreglar lo que el Cielo le había roto, así que la máquina se limitó a lo único que sí sabía calcular: quedarse ahí hasta que el silencio dejara de pesar tanto.`
+  },
+  {
+    dia: 14,
+    tema: "Algo del estilo para mi",
+    titulo: "Caminar y ya",
+    tipoMedia: "ninguno",
+    mediaUrl: "",
+    texto: `Estos días he estado saliendo harto a caminar pq ando cuidando al perro de mi hermana, y pues me ha servido bastante.
+
+A mí me pasa que cuando camino y guardo el celular la cabeza empieza a dar vueltas sola, pero no de mala forma, solo pienso en mis cosas, en lo que tengo pendiente, en lo que quiero escribir y bueno, casi siempre termino pensando en usted igual.
+
+No es gran cosa, solo que así es como suelo despejarme cuando ando muy saturado. Y ya, dato de lunes.`
+  },
+{
+    dia: 15,
+    tema: "Nuestro OST de fondo",
+    titulo: "Romansexx del Ruido",
+    tipoMedia: "spotify",
+    mediaUrl: "https://open.spotify.com/intl-es/track/0dYOvGgHgR8ADJXEB6h0mV?si=5a6d1d5855d144ad",
+    texto: `Aprovechando que recién salió el álbum de Alvarito y el Ferxxo, dejo esta por aquí pq siento que sí tiene mucho la vibra de nosotros (sin ofender a su plan de poner un OST de Ultrakill cuando nos toque jsjs).
+
+Entre lo de "bellaquita, pero a veces romántica" y el post-coro diciendo que es mi nena, mi lady y mi bestie... pues sí, literal es usted. Y ya sé que el reguetón no siempre es su género favorito, pero ahí le va ganando el gusto poquito a poco. Ahí me dice qué parte le gustó más (si no se me apena mucho).`
+  },
+  {
+    dia: 16,
+    tema: "En tu otra pantalla",
+    titulo: "Recordatorio: Re:Zero",
+    tipoMedia: "ninguno",
+    mediaUrl: "",
+    texto: `Pasaba por aquí nomás para recordarle que ya que se puso al día con Doomsday, ahora sí no tiene excusa para verse Re:Zero.
+
+Sabe que a mí me gusta bastante y me haría ilusión que le echara un ojo cuando tenga chance.
+
+Ahí sigue teniendo mi cuenta de Crunchy si se le olvidó, aprovéchela jsjs. Y sin spoilers de Rem, que luego usted ya sabe cosas.`
+  },
+  {
+    dia: 17,
+    tema: "Tacos y arepas",
+    titulo: "Lista oficial de comida pa' cuando venga",
+    tipoMedia: "ninguno",
+    mediaUrl: "",
+    texto: `Hoy en vez de ponerme a pelear por de dónde son las arepas o el nombre de los estados, mejor le dejo la lista oficial de cosas de aquí que sí o sí quiero que pruebe cuando venga:
+
+- Buñuelos de los de verdad (de bolita, no los planos en forma de mandala jsjs).
+- Un buen roscón con café o chocolate caliente.
+- Chocolate con queso, pa' que deje de decir que es antinatural hasta que lo pruebe.
+- Almojábanas recién salidas.
+- Salchipapa (salchicha y papas a la francesa, como le dice usted).
+- Tamal colombiano, pa' compararlo con el suyo de dulce.
+- Y la changua, esa tortura (literal sopa con leche como dijo una vez jsjs), solo por el meme y pa' ver su cara.
+
+Y pues ya me toca a mí animarme a la suya cuando vaya (aunque le aviso desde ya que a los mariscos y al chile les tengo respeto jsjs). Ahí me manda su lista oficial pa' irme mentalizando.`
+  },
+  {
+    dia: 18,
+    tema: "Una pregunta para mi tinta",
+    titulo: "Pregunta de viernes",
+    tipoMedia: "ninguno",
+    mediaUrl: "",
+    texto: `Hoy no le pongo mucho texto pq la verdad solo quería dejarle una pregunta de viernes, a ver si se anima a contestarla sin tanta vuelta jsjs.`,
+    pregunta: "¿Cuál es esa cosa pequeña que todavía no hemos hecho en llamada o por chat que le da penita pedirme, pero que en el fondo sí quiere intentar?"
   },
 ];
