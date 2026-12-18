@@ -128,7 +128,7 @@ No es gran cosa, solo que así es como suelo despejarme cuando ando muy saturado
     tema: "Nuestro OST de fondo",
     titulo: "Romansexx del Ruido",
     tipoMedia: "spotify",
-    mediaUrl: "https://open.spotify.com/intl-es/track/0dYOvGgHgR8ADJXEB6h0mV?si=5a6d1d5855d144ad",
+    mediaUrl: "https://open.spotify.com/track/0dYOvGgHgR8ADJXEB6h0mV",
     texto: `Aprovechando que recién salió el álbum de Alvarito y el Ferxxo, dejo esta por aquí pq siento que sí tiene mucho la vibra de nosotros (sin ofender a su plan de poner un OST de Ultrakill cuando nos toque jsjs).
 
 Entre lo de "bellaquita, pero a veces romántica" y el post-coro diciendo que es mi nena, mi lady y mi bestie... pues sí, literal es usted. Y ya sé que el reguetón no siempre es su género favorito, pero ahí le va ganando el gusto poquito a poco. Ahí me dice qué parte le gustó más (si no se me apena mucho).`
