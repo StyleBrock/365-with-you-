@@ -172,7 +172,14 @@ Y pues ya me toca a mí animarme a la suya cuando vaya (aunque le aviso desde ya
     texto: `Hoy no le pongo mucho texto pq la verdad solo quería dejarle una pregunta de viernes, a ver si se anima a contestarla sin tanta vuelta jsjs.`,
     pregunta: "¿Cuál es esa cosa pequeña que todavía no hemos hecho en llamada o por chat que le da penita pedirme, pero que en el fondo sí quiere intentar?"
   },
-  texto: `De todas las que salieron nuevas esta semana, esta es la que más se me ha quedado pegada jsjs.
+  {
+    dia: 19,
+    tema: "Nuestro OST de fondo",
+    titulo: "Dualingo",
+    tipoMedia: "spotify",
+    mediaUrl: "https://open.spotify.com/track/3GCA6V6wYrQYue9snyIAjR?si=1b078a7576194444",
+    texto: `De todas las que salieron nuevas esta semana, esta es la que más se me ha quedado pegada jsjs.
 
-La vibra de "no necesito entender el idioma pa' saber lo que quiero hacerte" me da mucha risa pero al mismo tiempo está durísima. Ya me dirá si a usted también le gusta o si la deja pasar pq suena muy playera.`
+Entre la vibra de "no necesito entender el idioma pa' saber lo que quiero hacerte" y el coro con lo de "traje chiquito y culo grandote"... pues cómo no pensar en usted, la verdad. Ya me dirá si a usted también le gusta o si se me apena con esa parte.`
+  },
 ];
