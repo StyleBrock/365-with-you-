@@ -172,4 +172,7 @@ Y pues ya me toca a mí animarme a la suya cuando vaya (aunque le aviso desde ya
     texto: `Hoy no le pongo mucho texto pq la verdad solo quería dejarle una pregunta de viernes, a ver si se anima a contestarla sin tanta vuelta jsjs.`,
     pregunta: "¿Cuál es esa cosa pequeña que todavía no hemos hecho en llamada o por chat que le da penita pedirme, pero que en el fondo sí quiere intentar?"
   },
+  texto: `De todas las que salieron nuevas esta semana, esta es la que más se me ha quedado pegada jsjs.
+
+La vibra de "no necesito entender el idioma pa' saber lo que quiero hacerte" me da mucha risa pero al mismo tiempo está durísima. Ya me dirá si a usted también le gusta o si la deja pasar pq suena muy playera.`
 ];
