@@ -182,4 +182,38 @@ Y pues ya me toca a mí animarme a la suya cuando vaya (aunque le aviso desde ya
 
 Entre la vibra de "no necesito entender el idioma pa' saber lo que quiero hacerte" y el coro con lo de "traje chiquito y culo grandote"... pues cómo no pensar en usted, la verdad. Ya me dirá si a usted también le gusta o si se me apena con esa parte.`
   },
+  {
+    dia: 20,
+    tema: "Domingo",
+    titulo: "Solo esto",
+    tipoMedia: "ninguno",
+    mediaUrl: "",
+    texto: `Te amo, Yare. Así de simple.`
+  },
+  {
+    dia: 21,
+    tema: "Dato de lunes",
+    titulo: "Plan de enfermero oficial",
+    tipoMedia: "ninguno",
+    mediaUrl: "",
+    texto: `Como anda enferma, (si lo escribo hoy martes jeje) le dejo el plan oficial de lo que yo haría si estuviera allá cuidándola:
+
+Primero, la obligo a quedarse hecha un burrito de cobijas en su cama (y no, no se puede levantar a hacer quehacer). Le preparo su té de manzanilla con galletas —o lo que se le antoje— y me aseguro de que sí se tome la medicina a su hora, aunque haga caras.
+
+Después me acuesto al lado suyo, la abrazo bien fuerte para pasarle calor, le pongo una peli o serie que no le dé tanto sueño y me quedo ahí haciéndole piojito hasta que se duerma tranquila. Sin celular, sin estrés y sin que tenga que preocuparse por nada.
+
+Recupérese pronto, mi vida. Aquí sigo esperando el día en que me toque hacerlo de verdad.`
+  },
+  {
+    dia: 22,
+    tema: "Nuestro OST de fondo",
+    titulo: "Cláusula de martes",
+    tipoMedia: "ninguno",
+    mediaUrl: "",
+    texto: `Hoy le dejo un aviso legal totalmente serio:
+
+Cuando por fin estemos frente a frente, se activa automáticamente la cláusula de "cero distancia personal". Incluye derecho a abrazos por la espalda sin aviso previo, robos aleatorios de besos cuando se distraiga hablando y mínimo diez minutos seguidos de solo mirarla sin decir nada.
+
+No se aceptan quejas ni devoluciones. Si sigue leyendo esto, ya firmó jsjs.`
+  },
 ];
