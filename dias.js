@@ -226,4 +226,93 @@ No se aceptan quejas ni devoluciones. Si sigue leyendo esto, ya firmó jsjs.`
 
 Solo esperar las 12 abrazados y ya. Ojalá el próximo diciembre no nos toque imaginarlo desde acá. Y me toque con usted.`
   },
+  {
+    dia: 24,
+    tema: "Nochebuena",
+    titulo: "24 de diciembre",
+    tipoMedia: "ninguno",
+    mediaUrl: "",
+    texto: `Feliz Navidad, Yare. Solo quería pasar a desearle que la pase bonito esta noche, que coma rico y que no se estrese con nada (ni con el ruido ni con el desorden).
+
+Ojalá ya se sienta mucho mejor de salud y que el próximo diciembre ya no nos toque celebrarlo por mensaje. La amo mucho.`
+  },
+  {
+    dia: 25,
+    tema: "Navidad",
+    titulo: "Pregunta de viernes",
+    tipoMedia: "ninguno",
+    mediaUrl: "",
+    texto: `Como hoy es viernes de Navidad y toca pregunta ligera, ahí le va una random jsjs.`,
+    pregunta: "Si pudiera pedir un regalo totalmente absurdo o innecesario para que yo se lo lleve cuando nos veamos, ¿qué pediría?"
+  },
+  {
+    dia: 26,
+    tema: "Nuestro OST de fondo",
+    titulo: "309",
+    tipoMedia: "spotify",
+    mediaUrl: "https://open.spotify.com/track/0q37bjxhRwzjtZynlU9ZsI?si=cf0c970236e04e4a",
+    texto: `Hoy no le pongo nada de cotorreo. Solo le dejo esta canción porque desde hace rato siento que explica demasiado bien lo que me pasa contigo.
+
+"Quiero ser tu libro favorito, ser tu luz en el abismo, ser tu sueño más bonito." Y al mismo tiempo esa parte de "uno dos, uno dos, te juro que yo siempre estaré cuando estás".
+
+Aunque a veces sienta que paso por un túnel o que la distancia pesa demasiado, aquí sigo, sin moverme. Te amo.`
+  },
+  {
+    dia: 27,
+    tema: "Domingo",
+    titulo: "Hoy le toca a usted",
+    tipoMedia: "ninguno",
+    mediaUrl: "",
+    texto: `Hoy no le escribo un texto largo yo, sino que le dejo una tarea de domingo muy seria:
+
+Escoja tres cosas que le gusten de usted misma —pueden ser de su forma de ser, de su físico, de algo que hace bien o cualquier tontería— y me las cuenta. Aunque se le haga raro o le dé pena.`
+  },
+  {
+    dia: 28,
+    tema: "Dato de lunes",
+    titulo: "Opinión impopular de lunes",
+    tipoMedia: "ninguno",
+    mediaUrl: "",
+    texto: `Como los lunes toca dato mío, hoy va uno sin tanta vuelta: el agua fría siempre va a ser superior al agua al tiempo, aunque usted diga que sabe metálica y prefiera comer hielo recién hecho porque "el del refri sabe feo" jsjs.
+
+Ahí se lo dejo para que arranque la semana indignada.`
+  },
+  {
+    dia: 29,
+    tema: "Nuestro OST de fondo",
+    titulo: "Imaginaste",
+    tipoMedia: "spotify",
+    mediaUrl: "https://open.spotify.com/track/6MvqgVj98rzMGuxdpIyzeh?si=be819856bfcc4564,
+    texto: `Yare, usted tiene una cara que lo dice todo y una boca que no dice nada. Eso a mí me tiene mal, la verdad.
+
+Cuando la tenga cerquita no voy a andar con vueltas: le agarro la mano, la miro hasta que se ponga nerviosa y le toco esos lugares que usted nunca me ha enseñado. Ahí sí quiero ver si sigue disimulando.
+
+Nos vemos pronto. Y cuando pase, no diga que no le avisé jsjs.INASTE`
+  },
+  {
+    dia: 30,
+    tema: "Miércoles",
+    titulo: "Un miércoles normal",
+    tipoMedia: "ninguno",
+    mediaUrl: "",
+    texto: `Estaba pensando en tres cosas muy simples que haríamos hoy si ya estuviéramos en el mismo lugar:
+
+1. Salir a comprar pan o cualquier cosa de comer sin tanta prisa.
+2. Que me haga piojito mientras vemos alguna serie o película que ninguno termine de ver.
+3. No tener que estar calculando la hora de México y la de Colombia para saber a qué hora nos dormimos.
+
+Nada muy elaborado, solo eso.`
+  },
+  {
+    dia: 31,
+    tema: "Fin de año",
+    titulo: "Cerrando diciembre",
+    tipoMedia: "ninguno",
+    mediaUrl: "",
+    texto: `Llegamos al último día del año y, aunque seguimos lejos, me pone muy feliz cerrar este 2026 sabiendo que usted sigue aquí conmigo.
+
+Gracias por cada noche hablando, por la paciencia con mis trabajos y por hacer que hasta los días más pesados se sientan más ligeros. El próximo año nos toca seguir sumando días juntos — y ojalá por fin dejar de contar kilómetros.
+
+Feliz año nuevo, Yare. La amo muchísimo.`
+  },
 ];
