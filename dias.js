@@ -282,12 +282,12 @@ Ahí se lo dejo para que arranque la semana indignada.`
     tema: "Nuestro OST de fondo",
     titulo: "Imaginaste",
     tipoMedia: "spotify",
-    mediaUrl: "https://open.spotify.com/track/6MvqgVj98rzMGuxdpIyzeh?si=be819856bfcc4564,
+    mediaUrl:"https://open.spotify.com/track/6MvqgVj98rzMGuxdpIyzeh?si=be819856bfcc4564",
     texto: `Yare, usted tiene una cara que lo dice todo y una boca que no dice nada. Eso a mí me tiene mal, la verdad.
 
 Cuando la tenga cerquita no voy a andar con vueltas: le agarro la mano, la miro hasta que se ponga nerviosa y le toco esos lugares que usted nunca me ha enseñado. Ahí sí quiero ver si sigue disimulando.
 
-Nos vemos pronto. Y cuando pase, no diga que no le avisé jsjs.INASTE`
+Nos vemos pronto. Y cuando pase, no diga que no le avisé jsjs.`
   },
   {
     dia: 30,
