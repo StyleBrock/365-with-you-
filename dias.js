@@ -216,4 +216,14 @@ Cuando por fin estemos frente a frente, se activa automáticamente la cláusula 
 
 No se aceptan quejas ni devoluciones. Si sigue leyendo esto, ya firmó jsjs.`
   },
+  {
+    dia: 23,
+    tema: "Víspera de Navidad",
+    titulo: "Plan de 24",
+    tipoMedia: "ninguno",
+    mediaUrl: "",
+    texto: `Mañana ya es 24 y honestamente no me imagino un mejor plan que estar allá con usted... no me gustaria algo como una fiesta grande donde se pierda del ambiente de estar los 2 juntos, solo comida rica, una pijama desde temprano y alguna serie o película que igual ni vamos a terminar de ver porque nos distraemos hablando o haciendo nada jsjs.
+
+Solo esperar las 12 abrazados y ya. Ojalá el próximo diciembre no nos toque imaginarlo desde acá. Y me toque con usted.`
+  },
 ];
